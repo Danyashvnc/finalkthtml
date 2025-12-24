@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskMaster - Главная</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="fas fa-rocket"></i> TaskMaster
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="problem.html">Проблема</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="solution.html">Решение</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="compare.html">Сравнение</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="security.html">Безопасность</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text fade-in">
+            <p class="badge-text">
+              <i class="fas fa-star"></i> AI-POWERED TASK MANAGEMENT
+            </p>
+            <h1>Task<span class="gradient-text">Master</span></h1>
+            <p class="description">
+              Революционный AI-ассистент для управления задачами с
+              геймификацией, умной аналитикой и автоматизацией рутины. Экономьте
+              до 40% рабочего времени!
+            </p>
+            <div class="stats-row">
+              <div class="stat-item">
+                <span class="stat-number">10K+</span>
+                <span class="stat-label">Пользователей</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">Довольных</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Поддержка</span>
+              </div>
+            </div>
+            <div class="hero-buttons">
+              <a href="solution.html" class="btn btn-primary btn-lg">
+                <i class="fas fa-play"></i> Узнать больше
+              </a>
+              <a href="problem.html" class="btn btn-outline-light btn-lg">
+                <i class="fas fa-info-circle"></i> О проблеме
+              </a>
+            </div>
+          </div>
+          <div class="hero-image fade-in-right">
+            <div class="app-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <span class="mockup-title">TaskMaster Dashboard</span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-sidebar">
+                  <div class="sidebar-item active">
+                    <i class="fas fa-home"></i>
+                  </div>
+                  <div class="sidebar-item"><i class="fas fa-tasks"></i></div>
+                  <div class="sidebar-item"><i class="fas fa-users"></i></div>
+                  <div class="sidebar-item">
+                    <i class="fas fa-chart-bar"></i>
+                  </div>
+                  <div class="sidebar-item"><i class="fas fa-cog"></i></div>
+                </div>
+                <div class="mockup-main">
+                  <div class="mockup-stats">
+                    <div class="mini-stat blue">
+                      <span class="mini-num">24</span>
+                      <span class="mini-label">Задачи</span>
+                    </div>
+                    <div class="mini-stat green">
+                      <span class="mini-num">18</span>
+                      <span class="mini-label">Готово</span>
+                    </div>
+                    <div class="mini-stat orange">
+                      <span class="mini-num">6</span>
+                      <span class="mini-label">В работе</span>
+                    </div>
+                  </div>
+                  <div class="mockup-tasks">
+                    <div class="mini-task">
+                      <span class="task-check done"
+                        ><i class="fas fa-check"></i
+                      ></span>
+                      <span class="task-text">Подготовить презентацию</span>
+                      <span class="task-badge green">+50 XP</span>
+                    </div>
+                    <div class="mini-task">
+                      <span class="task-check done"
+                        ><i class="fas fa-check"></i
+                      ></span>
+                      <span class="task-text">Созвон с командой</span>
+                      <span class="task-badge blue">+30 XP</span>
+                    </div>
+                    <div class="mini-task">
+                      <span class="task-check"></span>
+                      <span class="task-text">Отправить отчёт</span>
+                      <span class="task-badge purple">В работе</span>
+                    </div>
+                  </div>
+                  <div class="mockup-progress">
+                    <div class="progress-label">
+                      <span>Прогресс дня</span>
+                      <span>75%</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar-fill"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-preview">
+      <div class="container">
+        <div class="preview-grid">
+          <div class="preview-card slide-up delay-1">
+            <div class="preview-icon blue">
+              <i class="fas fa-microphone"></i>
+            </div>
+            <h4>Голосовое управление</h4>
+            <p>Создавай задачи голосом</p>
+          </div>
+          <div class="preview-card slide-up delay-2">
+            <div class="preview-icon purple">
+              <i class="fas fa-robot"></i>
+            </div>
+            <h4>AI-автоматизация</h4>
+            <p>Умное распределение задач</p>
+          </div>
+          <div class="preview-card slide-up delay-3">
+            <div class="preview-icon pink">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <h4>Геймификация</h4>
+            <p>Баллы, уровни, награды</p>
+          </div>
+          <div class="preview-card slide-up delay-4">
+            <div class="preview-icon green">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h4>Безопасность</h4>
+            <p>Защита данных 256-bit</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>© 2025 TaskMaster | Учебный проект | HTML & CSS | Ithub 2 курс</p>
+          <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="problem.html">Проблема</a>
+            <a href="solution.html">Решение</a>
+            <a href="security.html">Безопасность</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

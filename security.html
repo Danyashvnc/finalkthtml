@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskMaster - Безопасность</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="fas fa-rocket"></i> TaskMaster
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="problem.html">Проблема</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="solution.html">Решение</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="compare.html">Сравнение</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="security.html">Безопасность</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="page-section">
+      <div class="container">
+        <h2 class="section-title fade-in">
+          <i class="fas fa-shield-alt"></i> Безопасность данных
+        </h2>
+        <p class="page-subtitle fade-in">
+          Ваши данные под надёжной защитой — это наш главный приоритет
+        </p>
+        <div class="security-hero fade-in">
+          <div class="security-icon-big">
+            <i class="fas fa-lock"></i>
+          </div>
+          <h3>Защита корпоративного уровня</h3>
+          <p>
+            TaskMaster использует те же стандарты безопасности, что и крупнейшие
+            банки мира
+          </p>
+          <div class="security-badges">
+            <span class="sec-badge"
+              ><i class="fas fa-certificate"></i> ISO 27001</span
+            >
+            <span class="sec-badge"
+              ><i class="fas fa-check-circle"></i> SOC 2</span
+            >
+            <span class="sec-badge"
+              ><i class="fas fa-user-shield"></i> GDPR</span
+            >
+          </div>
+        </div>
+        <div class="six-cards security-cards">
+          <div class="security-card slide-up delay-1">
+            <div class="sec-card-icon blue">
+              <i class="fas fa-key"></i>
+            </div>
+            <h4>🔐 Шифрование AES-256</h4>
+            <p>
+              Все данные шифруются алгоритмом AES-256 — тот же стандарт, что
+              используют спецслужбы и банки.
+            </p>
+            <div class="sec-level">
+              <span>Уровень защиты:</span>
+              <div class="level-bar">
+                <div class="level-fill" style="width: 100%"></div>
+              </div>
+              <span class="level-text">Максимальный</span>
+            </div>
+          </div>
+          <div class="security-card slide-up delay-2">
+            <div class="sec-card-icon green">
+              <i class="fas fa-user-lock"></i>
+            </div>
+            <h4>🔑 Двухфакторная аутентификация</h4>
+            <p>
+              2FA через SMS, email или приложение-аутентификатор. Даже если
+              пароль украден — аккаунт защищён.
+            </p>
+            <div class="sec-level">
+              <span>Уровень защиты:</span>
+              <div class="level-bar">
+                <div class="level-fill green" style="width: 95%"></div>
+              </div>
+              <span class="level-text">Очень высокий</span>
+            </div>
+          </div>
+          <div class="security-card slide-up delay-3">
+            <div class="sec-card-icon purple">
+              <i class="fas fa-server"></i>
+            </div>
+            <h4>☁️ Защищённые серверы</h4>
+            <p>
+              Данные хранятся в дата-центрах AWS/Google Cloud с круглосуточной
+              охраной и резервным копированием.
+            </p>
+            <div class="sec-level">
+              <span>Уровень защиты:</span>
+              <div class="level-bar">
+                <div class="level-fill purple" style="width: 98%"></div>
+              </div>
+              <span class="level-text">Корпоративный</span>
+            </div>
+          </div>
+          <div class="security-card slide-up delay-4">
+            <div class="sec-card-icon orange">
+              <i class="fas fa-history"></i>
+            </div>
+            <h4>📋 Аудит действий</h4>
+            <p>
+              Полная история всех действий в системе. Вы всегда знаете кто,
+              когда и что изменил.
+            </p>
+            <div class="sec-level">
+              <span>Уровень защиты:</span>
+              <div class="level-bar">
+                <div class="level-fill orange" style="width: 90%"></div>
+              </div>
+              <span class="level-text">Высокий</span>
+            </div>
+          </div>
+          <div class="security-card slide-up delay-5">
+            <div class="sec-card-icon cyan">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <h4>🌐 SSL/TLS шифрование</h4>
+            <p>
+              Все данные передаются по защищённому протоколу HTTPS. Перехват
+              данных невозможен.
+            </p>
+            <div class="sec-level">
+              <span>Уровень защиты:</span>
+              <div class="level-bar">
+                <div class="level-fill cyan" style="width: 100%"></div>
+              </div>
+              <span class="level-text">Максимальный</span>
+            </div>
+          </div>
+          <div class="security-card slide-up delay-6">
+            <div class="sec-card-icon pink">
+              <i class="fas fa-user-cog"></i>
+            </div>
+            <h4>👥 Управление доступом</h4>
+            <p>
+              Гибкая система ролей: админ, менеджер, сотрудник. Каждый видит
+              только то, что ему нужно.
+            </p>
+            <div class="sec-level">
+              <span>Уровень защиты:</span>
+              <div class="level-bar">
+                <div class="level-fill pink" style="width: 85%"></div>
+              </div>
+              <span class="level-text">Высокий</span>
+            </div>
+          </div>
+        </div>
+        <h3 class="subtitle fade-in">
+          <i class="fas fa-info-circle"></i> Гарантии безопасности
+        </h3>
+        <div class="guarantees-grid">
+          <div class="guarantee-item slide-left">
+            <i class="fas fa-database"></i>
+            <div>
+              <h5>Резервное копирование</h5>
+              <p>
+                Автоматический бэкап каждые 6 часов. Восстановление данных за 5
+                минут.
+              </p>
+            </div>
+          </div>
+          <div class="guarantee-item slide-up">
+            <i class="fas fa-bug"></i>
+            <div>
+              <h5>Bug Bounty программа</h5>
+              <p>Платим хакерам за найденные уязвимости до $10,000.</p>
+            </div>
+          </div>
+          <div class="guarantee-item slide-right">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h5>Uptime 99.9%</h5>
+              <p>Гарантированная доступность сервиса. Мониторинг 24/7.</p>
+            </div>
+          </div>
+          <div class="guarantee-item slide-left">
+            <i class="fas fa-trash-alt"></i>
+            <div>
+              <h5>Право на удаление</h5>
+              <p>Полное удаление всех ваших данных по первому запросу.</p>
+            </div>
+          </div>
+          <div class="guarantee-item slide-up">
+            <i class="fas fa-file-contract"></i>
+            <div>
+              <h5>NDA и SLA</h5>
+              <p>Юридические гарантии конфиденциальности для корпораций.</p>
+            </div>
+          </div>
+          <div class="guarantee-item slide-right">
+            <i class="fas fa-headset"></i>
+            <div>
+              <h5>Поддержка 24/7</h5>
+              <p>Круглосуточная техподдержка для решения любых вопросов.</p>
+            </div>
+          </div>
+        </div>
+        <div class="thank-you-box fade-in">
+          <div class="thank-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Спасибо за внимание!</h3>
+          <p>Thank you for attention!</p>
+          <a href="index.html" class="btn btn-primary btn-lg">
+            <i class="fas fa-home"></i> На главную
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>
+            © 2024 TaskMaster | Учебный проект | HTML & CSS | Колледж 2 курс
+          </p>
+          <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="problem.html">Проблема</a>
+            <a href="solution.html">Решение</a>
+            <a href="security.html">Безопасность</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
